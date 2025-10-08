@@ -1,0 +1,1 @@
+Replace firebaseConfig.js with your project's config. Run: npm install && npm start
